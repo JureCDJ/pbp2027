@@ -3,7 +3,7 @@
  "meta": {
   "updated": "2026-10-26",
   "note": "Kontrole so začasne (enakomerno razporejene). Uradna trasa 2027 še ni objavljena.",
-  "savedAt": "2026-10-26T18:19:33.964Z"
+  "savedAt": "2026-12-14T22:18:12.401Z"
  },
  "event": {
   "name": "Paris-Brest-Paris Randonneurs",
@@ -225,7 +225,530 @@
    "obsIssues": ""
   }
  ],
- "calendar": [],
+ "calendar": [
+  {
+   "id": "c7tw1rt",
+   "date": "2026-11-29",
+   "title": "CX 1. VN Vrhnike (Pokal SLO)",
+   "type": "event"
+  },
+  {
+   "id": "c2qa4yg",
+   "date": "2026-12-06",
+   "title": "CX Polzela (Pokal SLO) – Jure M40–44, Tian MU17",
+   "type": "event"
+  },
+  {
+   "id": "cml4noe",
+   "date": "2026-12-13",
+   "title": "CX Pomgrad, Murska Sobota (Pokal SLO)",
+   "type": "event"
+  },
+  {
+   "id": "cxa7cq1",
+   "date": "2026-12-23",
+   "title": "Prijave CX Ljubljana do 23.59 (prijavim.se)",
+   "type": "deadline"
+  },
+  {
+   "id": "cs1r139",
+   "date": "2026-12-26",
+   "title": "CX Ljubljana, Stožice (Pokal SLO)",
+   "type": "event"
+  },
+  {
+   "id": "c709z6i",
+   "date": "2026-12-27",
+   "title": "Prijave CX Straža (DP) do 24.00 (prijavim.se, 20 €)",
+   "type": "deadline"
+  },
+  {
+   "id": "cfc2aw0",
+   "date": "2026-12-29",
+   "title": "CX Straža – DP, Športni park Breza, Hruševec 61 (Tian 12.00, Jure 13.00)",
+   "type": "event"
+  },
+  {
+   "id": "cjgyvsk",
+   "date": "2027-01-09",
+   "title": "PBP uradna predstavitev, Charenton 14–17h",
+   "type": "event"
+  },
+  {
+   "id": "cdi8cn7",
+   "date": "2027-01-16",
+   "title": "PBP predprijava 12:00 – najdaljši BRM 1000+",
+   "type": "deadline"
+  },
+  {
+   "id": "cbj8nwv",
+   "date": "2027-01-30",
+   "title": "PBP predprijava 12:00 – najdaljši BRM 600",
+   "type": "deadline"
+  },
+  {
+   "id": "cuk317h",
+   "date": "2027-02-13",
+   "title": "PBP predprijava 12:00 – najdaljši BRM 400",
+   "type": "deadline"
+  },
+  {
+   "id": "clj3r07",
+   "date": "2027-02-27",
+   "title": "PBP predprijava 12:00 – najdaljši BRM 300",
+   "type": "deadline"
+  },
+  {
+   "id": "cvgw8pk",
+   "date": "2027-03-13",
+   "title": "PBP predprijava 12:00 – najdaljši BRM 200",
+   "type": "deadline"
+  },
+  {
+   "id": "c9ntg7t",
+   "date": "2027-03-27",
+   "title": "PBP predprijava 12:00 – brez BRM",
+   "type": "deadline"
+  },
+  {
+   "id": "cwydguf",
+   "date": "2027-06-12",
+   "title": "PBP preklic nepretvorjenih predprijav",
+   "type": "deadline"
+  },
+  {
+   "id": "c1839z8",
+   "date": "2027-07-03",
+   "title": "PBP zadnji dan odjave z delnim povračilom",
+   "type": "deadline"
+  },
+  {
+   "id": "cxudwd3",
+   "date": "2027-08-23",
+   "title": "PBP štart 84h (5:00–6:00)",
+   "type": "event"
+  },
+  {
+   "id": "ckvj3m9",
+   "date": "2026-12-19",
+   "title": "BRM 200 Nočna (SLO)",
+   "type": "brevet"
+  },
+  {
+   "id": "c07r10b",
+   "date": "2027-01-02",
+   "title": "BRM 200 Novoletna (SLO)",
+   "type": "brevet"
+  },
+  {
+   "id": "c44rqro",
+   "date": "2027-01-16",
+   "title": "BRM 200 Istra (SLO)",
+   "type": "brevet"
+  },
+  {
+   "id": "ck5rr71",
+   "date": "2027-02-06",
+   "title": "BRM 200 Zimska klasika, Prvačina 08:00",
+   "type": "brevet"
+  },
+  {
+   "id": "ckqrvdr",
+   "date": "2027-03-06",
+   "title": "BRM 300 Zimska klasika, Prvačina 06:00 (prijave do 3. 3.)",
+   "type": "brevet"
+  },
+  {
+   "id": "cfxuppb",
+   "date": "2027-03-20",
+   "title": "BRM 200 Krog okoli Gorjancev, Kostanjevica 08:00",
+   "type": "brevet"
+  },
+  {
+   "id": "cms4p23",
+   "date": "2027-04-10",
+   "title": "BRM 400 AA V1, Prvačina 07:00 (prijave do 7. 4.)",
+   "type": "brevet"
+  },
+  {
+   "id": "cyrrus4",
+   "date": "2027-04-24",
+   "title": "BRM 600 / 1000 Gradovi na Slovenskem, Novo mesto 07:00 (prijave do 21. 4.)",
+   "type": "brevet"
+  },
+  {
+   "id": "cp0ai5s",
+   "date": "2027-04-27",
+   "title": "BRM 200 Randoweek, Novo mesto 07:00",
+   "type": "brevet"
+  },
+  {
+   "id": "c5jexke",
+   "date": "2027-04-29",
+   "title": "BRM 300 Randoweek, Novo mesto 07:00 (prijave do 26. 4.)",
+   "type": "brevet"
+  },
+  {
+   "id": "conj6z7",
+   "date": "2027-05-01",
+   "title": "BRM 400 Randoweek, Novo mesto 07:00 (prijave do 28. 4.)",
+   "type": "brevet"
+  },
+  {
+   "id": "cj3apus",
+   "date": "2027-05-08",
+   "title": "BRM 300 Po Dolenjski in Beli krajini 07:00 / BRM 400 Z Dolenjske na Goričko 06:00 / BRM 200 Zeleni dolenjski, Novo mesto (prijave do 5. 5.)",
+   "type": "brevet"
+  },
+  {
+   "id": "cp66fwo",
+   "date": "2027-05-22",
+   "title": "BRM 200 Brevet štirih dežel, Murska Sobota 08:00",
+   "type": "brevet"
+  },
+  {
+   "id": "c10lgj6",
+   "date": "2027-05-29",
+   "title": "BRM 300 + 400 AA V2 / BRM 200 Po Banjšicah, Prvačina 07:00 (prijave do 26. 5.)",
+   "type": "brevet"
+  },
+  {
+   "id": "c3pc41e",
+   "date": "2027-05-30",
+   "title": "BRM 200 Nedeljska razpeljava, Prvačina 07:00",
+   "type": "brevet"
+  },
+  {
+   "id": "ckolyq8",
+   "date": "2027-06-05",
+   "title": "BRM 300 + 600 Budimpešta, Hodoš 07:00 (prijave do 2. 6.)",
+   "type": "brevet"
+  },
+  {
+   "id": "czl1nty",
+   "date": "2027-06-23",
+   "title": "BRM 1000 1000km.si, Prvačina 00:30",
+   "type": "brevet"
+  },
+  {
+   "id": "cthu82j",
+   "date": "2027-06-24",
+   "title": "BRM 300 + 600 S Primorske na Goričko, Ajdovščina 07:00 / BRM 600 3 prestolnice, Hodoš 16:00 (prijave do 21. 6.)",
+   "type": "brevet"
+  },
+  {
+   "id": "cs9mnh6",
+   "date": "2026-12-17",
+   "title": "Prijave Požega Najduža noć do 23:59",
+   "type": "deadline"
+  },
+  {
+   "id": "ccw6mka",
+   "date": "2026-12-19",
+   "title": "Požega Najduža noć 214 km (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "cvvs81a",
+   "date": "2027-01-02",
+   "title": "BRM 200 Čakovec (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "cnqqfsx",
+   "date": "2027-01-23",
+   "title": "BRM 200 Zagreb (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "cet9jps",
+   "date": "2027-04-10",
+   "title": "BRM 300 Lupoglav (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "chhd1ay",
+   "date": "2027-04-17",
+   "title": "BRM 300 Zaprešić (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "cm79a7d",
+   "date": "2027-05-08",
+   "title": "BRM 400 Slavonski Brod / BRM 600 Varaždin (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "c2fkjlc",
+   "date": "2027-05-14",
+   "title": "BRM 400 Laktec (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "c99pl5k",
+   "date": "2027-05-29",
+   "title": "BRM 600 Laktec (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "cn5xkkn",
+   "date": "2027-06-05",
+   "title": "BRM 300 + 600 Slavonski Brod (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "cxzmb0k",
+   "date": "2027-06-19",
+   "title": "BRM 300 + 400 Đakovo (HR)",
+   "type": "brevet"
+  },
+  {
+   "id": "c9il4l4",
+   "date": "2027-03-07",
+   "title": "BRM 200 Camisano Vicentino (IT)",
+   "type": "brevet"
+  },
+  {
+   "id": "ckoawle",
+   "date": "2027-03-21",
+   "title": "BRM 200 Sommacampagna (IT)",
+   "type": "brevet"
+  },
+  {
+   "id": "c6p6u5i",
+   "date": "2027-04-18",
+   "title": "BRM 200 Pedavena (IT)",
+   "type": "brevet"
+  },
+  {
+   "id": "cjmmljh",
+   "date": "2027-05-08",
+   "title": "BRM 300 Opitergium, Oderzo (IT)",
+   "type": "brevet"
+  },
+  {
+   "id": "cz3hgqt",
+   "date": "2027-06-12",
+   "title": "BRM 600 Girorando / BRM 400 Friûl Grand Rando, Terzo di Aquileia (IT)",
+   "type": "brevet"
+  },
+  {
+   "id": "chmqcf1",
+   "date": "2027-06-13",
+   "title": "BRM 200 Terzo di Aquileia (IT)",
+   "type": "brevet"
+  },
+  {
+   "id": "c0q8q26",
+   "date": "2027-04-03",
+   "title": "BRM 200 Haid (AT) – razprodano",
+   "type": "brevet"
+  },
+  {
+   "id": "csf4oh6",
+   "date": "2027-04-24",
+   "title": "BRM 300 St. Georgen (AT) – razprodano",
+   "type": "brevet"
+  },
+  {
+   "id": "cocgz8n",
+   "date": "2027-04-25",
+   "title": "BRM 200 St. Georgen (AT)",
+   "type": "brevet"
+  },
+  {
+   "id": "chpiop8",
+   "date": "2027-05-01",
+   "title": "BRM 300 / 200 Haid (AT)",
+   "type": "brevet"
+  },
+  {
+   "id": "c6p91fy",
+   "date": "2027-05-15",
+   "title": "BRM 400 Haid (AT)",
+   "type": "brevet"
+  },
+  {
+   "id": "czno9iq",
+   "date": "2027-05-22",
+   "title": "BRM 400 Haid (AT)",
+   "type": "brevet"
+  },
+  {
+   "id": "cyo7ul1",
+   "date": "2027-06-05",
+   "title": "BRM 600 Haid (AT)",
+   "type": "brevet"
+  },
+  {
+   "id": "cqm6u5m",
+   "date": "2027-06-12",
+   "title": "BRM 600 Haid (AT)",
+   "type": "brevet"
+  },
+  {
+   "id": "cqrh0xe",
+   "date": "2027-04-10",
+   "title": "BRM 200 Mosonmagyaróvár (HU)",
+   "type": "brevet"
+  },
+  {
+   "id": "cht3aed",
+   "date": "2027-04-24",
+   "title": "BRM 300 Esztergom (HU)",
+   "type": "brevet"
+  },
+  {
+   "id": "cilpvef",
+   "date": "2027-05-08",
+   "title": "BRM 200 Szekszárd (HU)",
+   "type": "brevet"
+  },
+  {
+   "id": "cuqokp0",
+   "date": "2027-05-22",
+   "title": "BRM 400 Fonyód (HU)",
+   "type": "brevet"
+  },
+  {
+   "id": "chjkx9f",
+   "date": "2027-06-05",
+   "title": "BRM 200 Kaposvár (HU)",
+   "type": "brevet"
+  },
+  {
+   "id": "c2khg5p",
+   "date": "2027-06-19",
+   "title": "BRM 600 Mátrafüred (HU)",
+   "type": "brevet"
+  },
+  {
+   "id": "cmqyo9h",
+   "date": "2026-12-17",
+   "title": "Odprtje prijav Maraton okoli Pohorja (prijavim.se, 00.00)",
+   "type": "deadline"
+  },
+  {
+   "id": "cp6hv1u",
+   "date": "2026-12-31",
+   "title": "Nové Město SP – zadnji dan božične cene vstopnic (700 CZK + darilo)",
+   "type": "deadline"
+  },
+  {
+   "id": "cdr3xls",
+   "date": "2027-01-01",
+   "title": "Nova Eroica Istria – dvig cene",
+   "type": "deadline"
+  },
+  {
+   "id": "c2kn0yp",
+   "date": "2027-01-05",
+   "title": "Parenzana Gravel – dvig cene",
+   "type": "deadline"
+  },
+  {
+   "id": "c8mue8c",
+   "date": "2027-01-31",
+   "title": "L'Étape Slovenia – zadnji dan cene 69,99 €",
+   "type": "deadline"
+  },
+  {
+   "id": "ca499iz",
+   "date": "2027-02-09",
+   "title": "Parenzana Gravel – dvig cene",
+   "type": "deadline"
+  },
+  {
+   "id": "cjm13tb",
+   "date": "2027-02-14",
+   "title": "Parenzana Gravel Race",
+   "type": "event"
+  },
+  {
+   "id": "cn9gnmi",
+   "date": "2027-04-01",
+   "title": "Zadar Granfondo – zadnji dan cene 50 € / Nova Eroica dvig cene",
+   "type": "deadline"
+  },
+  {
+   "id": "cpsxpkm",
+   "date": "2027-04-18",
+   "title": "Wörthersee Gravel Race (AT)",
+   "type": "event"
+  },
+  {
+   "id": "c9vm02m",
+   "date": "2027-05-21",
+   "title": "Nové Město na Moravě – UCI MTB svetovni pokal (dan 1)",
+   "type": "event"
+  },
+  {
+   "id": "cic0quz",
+   "date": "2027-05-22",
+   "title": "MTB Biči po Čiči, Hrušica / Nové Město SP (dan 2)",
+   "type": "event"
+  },
+  {
+   "id": "c7y6nx7",
+   "date": "2027-05-23",
+   "title": "Nové Město na Moravě – UCI MTB svetovni pokal XCO (dan 3)",
+   "type": "event"
+  },
+  {
+   "id": "cfvoteu",
+   "date": "2027-06-06",
+   "title": "Maraton okoli Pohorja, Maribor 9.00 (150/72/50 km)",
+   "type": "event"
+  },
+  {
+   "id": "cso76p4",
+   "date": "2027-06-12",
+   "title": "NLB Franja / Barjanka (dan 1)",
+   "type": "event"
+  },
+  {
+   "id": "ceojdy0",
+   "date": "2027-06-13",
+   "title": "NLB Franja (dan 2) / Nova Eroica Istria",
+   "type": "event"
+  },
+  {
+   "id": "cwsikuo",
+   "date": "2027-08-01",
+   "title": "Šmarski kolesarski maraton, 66 km 9.00",
+   "type": "event"
+  },
+  {
+   "id": "c5iupsr",
+   "date": "2027-09-04",
+   "title": "L'Étape Slovenia, Kranj (dan 1)",
+   "type": "event"
+  },
+  {
+   "id": "c4riwws",
+   "date": "2027-09-05",
+   "title": "L'Étape Slovenia, Kranj (dan 2)",
+   "type": "event"
+  },
+  {
+   "id": "cvee63j",
+   "date": "2027-09-18",
+   "title": "Czech Cup MTB XCO Nové Město (dan 1)",
+   "type": "event"
+  },
+  {
+   "id": "c5h3zho",
+   "date": "2027-09-19",
+   "title": "Czech Cup MTB XCO Nové Město (dan 2)",
+   "type": "event"
+  },
+  {
+   "id": "ccuwyzf",
+   "date": "2027-10-17",
+   "title": "Zadar Granfondo",
+   "type": "event"
+  }
+ ],
  "controls": [
   {
    "id": "k0",
