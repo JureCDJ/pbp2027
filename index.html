@@ -103,13 +103,13 @@ svg text{fill:var(--muted);font:11px var(--body)}
 .chart{width:100%;height:auto;display:block}
 .legend{display:flex;gap:1rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
 .legend i{display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.3rem;vertical-align:-1px}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
 .cal .h{font:600 .8rem var(--cond);color:var(--muted);padding:.2rem}
-.cal .d{min-height:5.2rem;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:.2rem .3rem;font-size:.75rem}
+.cal .d{min-width:0;min-height:5.2rem;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:.2rem .3rem;font-size:.75rem;overflow:hidden}
 .cal .d.out{opacity:.35}
 .cal .d.today{border-color:var(--ink);border-width:2px}
 .cal .d .n{font-weight:700}
-.cal .ev{display:block;border-radius:3px;padding:0 .25rem;margin-top:2px;background:var(--ink);color:var(--paper);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cal .ev{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;border-radius:3px;padding:.05rem .25rem;margin-top:2px;background:var(--ink);color:var(--paper);overflow:hidden;white-space:normal;overflow-wrap:anywhere;hyphens:auto;line-height:1.25}
 .cal .ev.brevet{background:var(--hivis);color:var(--hivis-ink)}
 .cal .ev.deadline{background:var(--stamp);color:var(--paper)}
 .brev{margin-bottom:1rem}
