@@ -753,6 +753,18 @@
    "date": "2027-07-03",
    "title": "BRM 400 Bratislava, Hodoš (železniška postaja), 05:00 (prijave: ni objavljeno)",
    "type": "brevet"
+  },
+  {
+   "id": "cinp0h3",
+   "date": "2027-03-31",
+   "title": "NLB Barjanka / Maraton Franja – zadnji dan prve cenovne stopnje (Barjanka 25 €, veliki Franja 53 €)",
+   "type": "deadline"
+  },
+  {
+   "id": "cn3gpih",
+   "date": "2027-05-14",
+   "title": "NLB Barjanka / Maraton Franja – zadnji dan druge cenovne stopnje (Barjanka 30 €, veliki Franja 64 €)",
+   "type": "deadline"
   }
  ],
  "controls": [
