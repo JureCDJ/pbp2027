@@ -1,9 +1,9 @@
 {
  "schemaVersion": 2,
  "meta": {
-  "updated": "2026-10-26",
+  "updated": "2026-12-28",
   "note": "Kontrole so začasne (enakomerno razporejene). Uradna trasa 2027 še ni objavljena.",
-  "savedAt": "2026-12-14T22:18:12.401Z"
+  "savedAt": "2026-12-28T19:11:45.939Z"
  },
  "event": {
   "name": "Paris-Brest-Paris Randonneurs",
@@ -137,16 +137,16 @@
   {
    "id": "b1",
    "season": 2026,
-   "date": "",
-   "name": "Brevet oktober 2026 (za predprijavo)",
-   "distance": 0,
-   "elevationM": 0,
-   "organizer": "",
-   "status": "planiran",
-   "homologation": "",
-   "movingTimeH": null,
-   "totalTimeH": null,
-   "avgPowerW": null,
+   "date": "2026-10-25",
+   "name": "BRM 200 km Benkovac - zima",
+   "distance": 211,
+   "elevationM": 1.583,
+   "organizer": "Randonneurs Croa e",
+   "status": "opravljen",
+   "homologation": "No BC-2026-9748",
+   "movingTimeH": 7,
+   "totalTimeH": 7,
+   "avgPowerW": 184,
    "obsFood": "",
    "obsGear": "",
    "obsSleep": "",
@@ -751,7 +751,7 @@
   {
    "id": "ca48je5",
    "date": "2027-07-03",
-   "title": "BRM 400 Bratislava, Hodoš (železniška postaja), 05:00 (prijave do 30. 6. 2027 05:00)",
+   "title": "BRM 400 Bratislava, Hodoš (železniška postaja), 05:00 (prijave: ni objavljeno)",
    "type": "brevet"
   },
   {
@@ -764,30 +764,6 @@
    "id": "cn3gpih",
    "date": "2027-05-14",
    "title": "NLB Barjanka / Maraton Franja – zadnji dan druge cenovne stopnje (Barjanka 30 €, veliki Franja 64 €)",
-   "type": "deadline"
-  },
-  {
-   "id": "cw1705h",
-   "date": "2027-10-02",
-   "title": "Istria300, Poreč (302/209/135 km)",
-   "type": "event"
-  },
-  {
-   "id": "crfdf2j",
-   "date": "2026-12-30",
-   "title": "Istria300, Poreč – konec predprijav (24.00)",
-   "type": "deadline"
-  },
-  {
-   "id": "co2tdk7",
-   "date": "2027-01-01",
-   "title": "Istria300, Poreč – odprtje izključnih prijav za predprijavljene (18.00)",
-   "type": "deadline"
-  },
-  {
-   "id": "cieeu9n",
-   "date": "2027-01-15",
-   "title": "Istria300, Poreč – odprtje prijav za vse (18.00)",
    "type": "deadline"
   }
  ],
