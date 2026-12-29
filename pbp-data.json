@@ -765,6 +765,30 @@
    "date": "2027-05-14",
    "title": "NLB Barjanka / Maraton Franja – zadnji dan druge cenovne stopnje (Barjanka 30 €, veliki Franja 64 €)",
    "type": "deadline"
+  },
+  {
+   "id": "cw1705h",
+   "date": "2027-10-02",
+   "title": "Istria300, Poreč (302/209/135 km)",
+   "type": "event"
+  },
+  {
+   "id": "crfdf2j",
+   "date": "2026-12-30",
+   "title": "Istria300, Poreč – konec predprijav (24.00)",
+   "type": "deadline"
+  },
+  {
+   "id": "co2tdk7",
+   "date": "2027-01-01",
+   "title": "Istria300, Poreč – odprtje izključnih prijav za predprijavljene (18.00)",
+   "type": "deadline"
+  },
+  {
+   "id": "cieeu9n",
+   "date": "2027-01-15",
+   "title": "Istria300, Poreč – odprtje prijav za vse (18.00)",
+   "type": "deadline"
   }
  ],
  "controls": [
