@@ -324,8 +324,8 @@
   },
   {
    "id": "cxudwd3",
-   "date": "2027-08-23",
-   "title": "PBP štart 84h (5:00–6:00)",
+   "date": "2027-08-22",
+   "title": "PBP štart skupina 80 h",
    "type": "event"
   },
   {
@@ -789,6 +789,24 @@
    "date": "2027-01-15",
    "title": "Istria300, Poreč – odprtje prijav za vse (18.00)",
    "type": "deadline"
+  },
+  {
+   "id": "c24mb5y",
+   "date": "2027-06-17",
+   "title": "Tour de Piran 250 km",
+   "type": "event"
+  },
+  {
+   "id": "ci0u5yq",
+   "date": "2027-10-09",
+   "title": "MTB Krk'n'Roll (datum po planu, uradno še ni objavljen)",
+   "type": "event"
+  },
+  {
+   "id": "clrsolo",
+   "date": "2027-11-27",
+   "title": "Dikra CX",
+   "type": "event"
   }
  ],
  "controls": [
